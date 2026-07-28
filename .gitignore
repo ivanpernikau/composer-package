@@ -1,0 +1,7 @@
+/.idea/
+/build/
+/vendor/
+/.phpstan-cache/
+/.phpunit.cache/
+.phpunit.result.cache
+composer.lock
